@@ -70,6 +70,7 @@ sales-automation-ai
 │   ├── research-agent.md
 │   └── cold-email.md
 ├── README.md
+├── LICENSE
 └── .gitignore
 ```
 
